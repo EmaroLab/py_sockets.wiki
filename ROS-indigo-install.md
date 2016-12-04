@@ -29,7 +29,9 @@ Install ROS Indigo:
 7.- Create ROS Workspace:
 
 `cd`
+
 `mkdir ros_ws`
+
 `mkdir -p ~/ros_ws/src`
 
 8.- Source ROS Setup:
